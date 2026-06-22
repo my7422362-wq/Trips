@@ -127,7 +127,7 @@ npm run lint
 ## رابط الديمو (Demo)
 > ضع هنا رابط الديمو على حسب الاستضافة/النشر الذي تستخدمه.
 
-- Demo: (ضع الرابط هنا)
+- Demo: (https://trips-two-hazel.vercel.app/)
 
 ---
 
